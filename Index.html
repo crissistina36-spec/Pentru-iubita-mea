@@ -1,0 +1,122 @@
+<!DOCTYPE html>  
+<html lang="ro">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Pentru cea mai bună iubită ❤️</title>  
+<style>  
+    body {  
+        margin: 0;  
+        font-family: 'Arial', sans-serif;  
+        background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);  
+        display: flex;  
+        justify-content: center;  
+        align-items: center;  
+        height: 100vh;  
+        text-align: center;  
+        overflow: hidden;  
+    }  
+  
+    .card {  
+        background: white;  
+        padding: 40px;  
+        border-radius: 20px;  
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);  
+        animation: fadeIn 2s ease-in-out;  
+        max-width: 400px;  
+    }  
+  
+    h1 {  
+        color: #e6005c;  
+        margin-bottom: 10px;  
+    }  
+  
+    p {  
+        font-size: 18px;  
+        color: #444;  
+    }  
+  
+    .martisor {  
+        margin: 20px auto;  
+        width: 120px;  
+        height: 120px;  
+        border-radius: 50%;  
+        background: radial-gradient(circle at 30% 30%, white 40%, red 60%);  
+        border: 5px solid white;  
+        position: relative;  
+        animation: float 3s ease-in-out infinite;  
+    }  
+  
+    .martisor::before {  
+        content: "";  
+        position: absolute;  
+        top: -40px;  
+        left: 50%;  
+        width: 6px;  
+        height: 40px;  
+        background: repeating-linear-gradient(  
+            45deg,  
+            red,  
+            red 5px,  
+            white 5px,  
+            white 10px  
+        );  
+        transform: translateX(-50%);  
+    }  
+  
+    @keyframes fadeIn {  
+        from {opacity: 0; transform: scale(0.8);}  
+        to {opacity: 1; transform: scale(1);}  
+    }  
+  
+    @keyframes float {  
+        0%, 100% { transform: translateY(0); }  
+        50% { transform: translateY(-10px); }  
+    }  
+  
+    .heart {  
+        position: absolute;  
+        color: rgba(255, 0, 90, 0.4);  
+        font-size: 20px;  
+        animation: fall linear infinite;  
+    }  
+  
+    @keyframes fall {  
+        from { transform: translateY(-10vh); }  
+        to { transform: translateY(110vh); }  
+    }  
+</style>  
+</head>  
+<body>  
+  
+<div class="card">  
+    <div class="martisor"></div>  
+    <h1>Pentru cea mai bună iubită ❤️</h1>  
+    <p>  
+        De 1 Martie îți dăruiesc acest mărțișor virtual,    
+        dar iubirea mea pentru tine este cât se poate de reală.    
+        Ești zâmbetul meu preferat și cel mai frumos lucru din viața mea.  
+    </p>  
+</div>  
+  
+<script>  
+    // Inimi care cad  
+    function createHeart() {  
+        const heart = document.createElement("div");  
+        heart.classList.add("heart");  
+        heart.innerHTML = "❤";  
+        heart.style.left = Math.random() * 100 + "vw";  
+        heart.style.animationDuration = (Math.random() * 3 + 2) + "s";  
+        heart.style.fontSize = (Math.random() * 20 + 10) + "px";  
+        document.body.appendChild(heart);  
+  
+        setTimeout(() => {  
+            heart.remove();  
+        }, 5000);  
+    }  
+  
+    setInterval(createHeart, 300);  
+</script>  
+  
+</body>  
+</html>  
